@@ -1,0 +1,11 @@
+
+# Ignore files that are larger than 100MB
+*.git/lfs/objects/100MB+*
+
+/node_modules
+/dist
+
+
+
+
+
